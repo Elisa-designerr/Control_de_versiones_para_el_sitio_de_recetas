@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #e2e8f0;
+    font-family: "Nunito", sans-serif;
+    color: #646054;
+    text-align: center;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background-color: #dde2e7;
+    align-items: center;
+    display: flex;
+}
+
+nav {
+    display: flex;
+    gap: 40px;
+    margin-left: 20px;
+}
+
+nav a {
+    font-size: 1rem;
+    color: #646054;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+a[href="./contacto.html"] {
+    text-decoration: none;
+    color: #646054
+}
+
+a:hover {
+    background: #5d4f6638;
+    padding: 6px;
+    color: rgb(66, 109, 134);
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+p+a {
+    text-decoration: none;
+    background: #e6dce3;
+    padding: 6px;
+    border-radius: 15px;
+    color: #53514d;
+}
+
+h1 {
+    padding-top: 20px;
+}
+
+#titu {
+    padding: 10px;
+    font-size: 1.9rem;
+    background: #cfcadd;
+    border-radius: 20px;
+}
+
+#titu2 {
+    font-size: 1.5rem;
+    padding: 10px;
+    background: #e4e2e9;
+    border-radius: 20px;
+}
+
+figure img {
+    width: 45px;
+    padding: 5px 5px;
+}
+
+section {
+    font-size: 1.2rem;
+    padding: 30px;
+}
+
+article {
+    font-size: 1.2rem;
+    padding-top: 40px;
+    margin: auto;
+    width: 52%;
+    columns: 2;
+    text-align: left;
+}
+
+p {
+    font-size: 1.2rem;
+    padding-top: 65px;
+    margin-bottom: 10px;
+}
+
+img {
+    border-radius: 6px;
+    width: 230px;
+}
+.imgRe{
+     border-radius: 6px;
+    width: 300px;
+}
+
+.in,
+.pa {
+    gap: 20px;
+    width: 60%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 25px 35px;
+    margin: auto;
+    margin-top: 50px;
+    width: 30%;
+    height: 400px;
+    text-align: start;
+    background: #ac9ca55e;
+    border-radius: 10px;
+}
+
+textarea~button {
+    margin-top: 30px;
+    padding: 12px;
+    background-color: #6c5c7a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8d8c91;
+    transition: 0.3s;
+    color: #2a1d36;
+}
+
+form label {
+    font-weight: bold;
+}
+
+input,
+textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+footer {
+    padding: 20px;
+    display: block;
+    height: 170px;
+    background-color: #13161d;
+    color: #eff6ee;
+    font-size: 1.1rem;
+}
